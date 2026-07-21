@@ -1,0 +1,57 @@
+1.Clone Repo
+    git clone https://github.com/username/repository.git
+2.select project folder
+    cd folder_name
+3.open the folder
+    code .
+4.check status
+    git status
+5.get latest changes
+    git pull
+6.add all files 
+    git add .
+    or
+    git add folder_name\file_name
+7.commit
+    git commit -m "Added Array programs"
+8.push
+    git push
+9.view commit history
+    git log --oneline
+10.to check branch
+    git branch
+11.create new branch
+    git checkout -b feature/arrays
+12.switch branch
+    git checkout main
+    or
+    git switch main
+13.merge branch
+    git merge feature/arrays
+14.Delete branch
+    git branch -d feature/arrays
+15.remote repository
+    git remote -v
+16.connect project to github
+    git remote add origin https://github.com/username/repository.git
+17.for new project Init
+    git init
+18.rename branch
+    git branch -M main
+19.first push 
+    git push -u origin main
+---------------------------------------------------------------------
+Git daily workflow with VScode:-
+git pull
+git status
+git add .
+git commit -m "Solved Binary Search questions"
+git push
+----------------------------------------------------------------------
+for new project:-
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/username/repository.git
+git push -u origin main
